@@ -10,9 +10,9 @@
 <!-- AUTO-GENERATED-INDEX:START -->
 # 文章索引
 
-> 当前共 55 篇文章，按分类整理如下。
+> 当前共 56 篇文章，按分类整理如下。
 
-## AI（9）
+## AI（10）
 
 - [前端开发常用 Skills](AI/前端开发常用skills.md)
 - [资深前端转型 AI 应用工程师：学习计划](AI/资深前端转型AI应用工程师-学习计划.md)
@@ -22,6 +22,7 @@
 - [AI 辅助开发流程：Superpowers（以 Cursor 为例）](AI/AI%20辅助开发流程-superpowers.md)
 - [AI 时代前端团队规范（建议版最佳实践）](AI/AI%20时代前端团队规范.md)
 - [AI辅助开发流程-Harness Engineering vs superpower](AI/AI辅助开发流程-Harness%20Engineering%20vs%20superpower.md)
+- [RAG 基础知识学习](AI/rag-basics.md)
 - [rule（编码规范、安全红线、代码风格）](AI/AI辅助编程-通用规范.md)
 
 ## CSS（8）
