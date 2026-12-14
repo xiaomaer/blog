@@ -14,10 +14,12 @@
   - [AI 辅助开发流程：Superpowers（以 Cursor 为例）](AI/AI%20辅助开发流程-superpowers.md)
   - [AI 时代前端团队规范（建议版最佳实践）](AI/AI%20时代前端团队规范.md)
   - [AI辅助开发流程-Harness Engineering vs superpower](AI/AI辅助开发流程-Harness%20Engineering%20vs%20superpower.md)
+  - [Coze vs Dify：AI Agent 开发平台对比与技术选型](AI/Coze%20vs%20Dify：AI%20Agent%20开发平台对比与技术选型.md)
   - [LangChain vs LangGraph：AI Agent 开发原理、实战与技术选型](AI/langchain-vs-langgraph.md)
   - [OpenAI Agents SDK 深度解析：核心原理、适用场景、框架对比与工程实践](AI/openai-agents-sdk.md)
   - [RAG 基础知识学习](AI/rag-basics.md)
   - [rule（编码规范、安全红线、代码风格）](AI/AI辅助编程-通用规范.md)
+  - [Text-to-SQL 技术详解：从自然语言查询到 AI Agent 工程化落地](AI/Text-to-SQL技术详解与工程实践.md)
 
 - CSS
   - [单行(多行)文本超出显示省略号](CSS/单行(多行)文本超出显示省略号.md)
