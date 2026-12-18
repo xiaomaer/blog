@@ -3,6 +3,7 @@
 - [首页](/)
 
 - AI
+  - [从 0 到 1 学习 AI 应用与 Agent 开发：7 套免费教程和 8 周学习路线](AI/AI-Agent从零到一实战指南.md)
   - [前端开发常用 Skills](AI/前端开发常用skills.md)
   - [深度解析 Vercel AI SDK：核心定位、生态对比与全栈实战](AI/深度解析%20Vercel%20AI%20SDK.md)
   - [一个 Agent 有多个 Tool，如何管理调用顺序？](AI/Agent多个Tool如何管理调用顺序.md)
