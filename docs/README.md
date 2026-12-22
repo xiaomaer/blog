@@ -10,9 +10,9 @@
 <!-- AUTO-GENERATED-INDEX:START -->
 # 文章索引
 
-> 当前共 64 篇文章，按分类整理如下。
+> 当前共 66 篇文章，按分类整理如下。
 
-## AI（18）
+## AI（20）
 
 - [从 0 到 1 学习 AI 应用与 Agent 开发：7 套免费教程和 8 周学习路线](AI/AI-Agent从零到一实战指南.md)
 - [前端开发常用 Skills](AI/前端开发常用skills.md)
@@ -20,6 +20,7 @@
 - [一个 Agent 有多个 Tool，如何管理调用顺序？](AI/Agent多个Tool如何管理调用顺序.md)
 - [资深前端转型 AI 应用工程师：学习计划](AI/资深前端转型AI应用工程师-学习计划.md)
 - [Agent 多工具调用编排：原理、架构与工程落地](AI/Agent多工具调用编排_通用工程实践指南.md)
+- [Agent 任务准确率评估实战指南](AI/Agent任务准确率评估实战指南.md)
 - [Agent Browser 在前端工程中的适用场景、接入方式与 E2E 实践](AI/agent%20Browser%20在前端工程中的适用场景、接入方式与%20E2E%20实践.md)
 - [AI 辅助开发流程-openspec规范驱动开发](AI/AI%20辅助开发流程-openspec规范驱动开发.md)
 - [AI 辅助开发流程：Skill（技能）](AI/AI%20辅助开发流程-skill.md)
@@ -27,6 +28,7 @@
 - [AI 时代前端团队规范（建议版最佳实践）](AI/AI%20时代前端团队规范.md)
 - [AI辅助开发流程-Harness Engineering vs superpower](AI/AI辅助开发流程-Harness%20Engineering%20vs%20superpower.md)
 - [Coze vs Dify：AI Agent 开发平台对比与技术选型](AI/Coze%20vs%20Dify：AI%20Agent%20开发平台对比与技术选型.md)
+- [Harness 到底是什么？它和 Agent 是什么关系？](AI/Agent_Harness与Agent关系详解.md)
 - [LangChain vs LangGraph：AI Agent 开发原理、实战与技术选型](AI/langchain-vs-langgraph.md)
 - [OpenAI Agents SDK 深度解析：核心原理、适用场景、框架对比与工程实践](AI/openai-agents-sdk.md)
 - [RAG 基础知识学习](AI/rag-basics.md)
