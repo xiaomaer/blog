@@ -10,9 +10,9 @@
 <!-- AUTO-GENERATED-INDEX:START -->
 # 文章索引
 
-> 当前共 66 篇文章，按分类整理如下。
+> 当前共 68 篇文章，按分类整理如下。
 
-## AI（20）
+## AI（22）
 
 - [从 0 到 1 学习 AI 应用与 Agent 开发：7 套免费教程和 8 周学习路线](AI/AI-Agent从零到一实战指南.md)
 - [前端开发常用 Skills](AI/前端开发常用skills.md)
@@ -29,7 +29,9 @@
 - [AI辅助开发流程-Harness Engineering vs superpower](AI/AI辅助开发流程-Harness%20Engineering%20vs%20superpower.md)
 - [Coze vs Dify：AI Agent 开发平台对比与技术选型](AI/Coze%20vs%20Dify：AI%20Agent%20开发平台对比与技术选型.md)
 - [Harness 到底是什么？它和 Agent 是什么关系？](AI/Agent_Harness与Agent关系详解.md)
+- [LangChain 适用于什么场景，主要解决什么问题？](AI/LangChain适用场景与核心问题详解.md)
 - [LangChain vs LangGraph：AI Agent 开发原理、实战与技术选型](AI/langchain-vs-langgraph.md)
+- [LangChain vs OpenAI Agents SDK](AI/LangChain-vs-OpenAI-Agents-SDK.md)
 - [OpenAI Agents SDK 深度解析：核心原理、适用场景、框架对比与工程实践](AI/openai-agents-sdk.md)
 - [RAG 基础知识学习](AI/rag-basics.md)
 - [rule（编码规范、安全红线、代码风格）](AI/AI辅助编程-通用规范.md)
